@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋,  I'm Rambhadra Kumar</h1>
-<h3 align="center">Building Cognitive Systems | LLM · RAG · Agentic AI · GenAI</h3>
+<h3 align="center">AI/ML Engineer | IIIT Vadodara CSE '27 | LLMs, RAG, Computer Vision & Model Optimization</h3>
  
 <p align="center"> 
   <img src="https://komarev.com/ghpvc/?username=Rambhadrakumar5050&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -28,7 +28,7 @@
 ---
 ### 🧠About Me
 
-I'm a **3rd-year CSE undergraduate** at **IIIT Vadodara**, deeply fascinated by the architecture of intelligence — from classical ML to the latest in **Generative AI**.  
+I'm a **4th-year CSE undergraduate** at **IIIT Vadodara**, deeply fascinated by the architecture of intelligence — from classical ML to the latest in **Generative AI**.  
 I don't just use models; I build **agents**, design **RAG pipelines**, and experiment with **LLM orchestration**.
 
 🔭 **Currently working on:**  
